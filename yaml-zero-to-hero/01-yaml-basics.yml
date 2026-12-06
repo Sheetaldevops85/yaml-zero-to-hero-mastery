@@ -1,0 +1,18 @@
+
+# Azure DevOps YAML - Lesson 01
+
+trigger:
+  - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+  - script: echo "Hello Sheetal!"
+    displayName: 'First YAML Command'
+
+  - script: |
+      echo "Welcome to YAML Zero to Hero"
+      echo "Learning Azure DevOps Pipelines"
+      echo "My first CI pipeline"
+    displayName: 'Print Multiple Messages'
