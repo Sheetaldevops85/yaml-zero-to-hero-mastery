@@ -1,0 +1,26 @@
+
+# Azure DevOps YAML - Lesson 02
+
+trigger:
+  - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  appName: 'MyAzureApplication'
+  environment: 'Development'
+  version: '1.0'
+
+steps:
+  - script: echo "Application Name is $(appName)"
+    displayName: 'Print Application Name'
+
+  - script: echo "Environment is $(environment)"
+    displayName: 'Print Environment'
+
+  - script: echo "Application Version is $(version)"
+    displayName: 'Print Version'
+
+  - script: echo "Build Number is $(Build.BuildNumber)"
+    displayName: 'Print Predefined Variable'
